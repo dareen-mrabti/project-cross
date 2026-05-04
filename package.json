@@ -1,0 +1,19 @@
+{
+  "name": "art-tracker",
+  "version": "1.0.0",
+  "description": "A simple Electron desktop application for tracking artworks.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [
+    "electron",
+    "art",
+    "tracker"
+  ],
+  "author": "University Student",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^41.5.0"
+  }
+}

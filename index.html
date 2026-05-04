@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Art Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Van Gogh Inspired Desktop Journal</p>
+        <h1>Art Tracker</h1>
+        <p class="subtitle">Collect artwork titles, artists, and notes in a calm Starry Night workspace.</p>
+      </div>
+      <button id="newArtworkButton" class="glow-button">Add Artwork</button>
+    </section>
+
+    <section class="content-panel">
+      <div class="section-header">
+        <h2>Your Artworks</h2>
+        <span id="artworkCount" class="count-badge">0 saved</span>
+      </div>
+
+      <div id="emptyMessage" class="empty-message">
+        No artworks yet. Add your first piece from the button above or the File menu.
+      </div>
+
+      <div id="artworkList" class="artwork-list"></div>
+    </section>
+  </main>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

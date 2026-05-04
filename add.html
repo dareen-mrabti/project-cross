@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Artwork</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="child-page">
+  <main class="add-shell">
+    <section class="form-panel">
+      <p class="eyebrow">New Artwork</p>
+      <h1>Add to Collection</h1>
+
+      <form id="artworkForm">
+        <label for="title">Title</label>
+        <input id="title" type="text" placeholder="Example: The Starry Night" required>
+
+        <label for="artist">Artist</label>
+        <input id="artist" type="text" placeholder="Example: Vincent van Gogh" required>
+
+        <label for="description">Description</label>
+        <textarea id="description" rows="5" placeholder="Write a short note about this artwork..." required></textarea>
+
+        <div id="formMessage" class="form-message"></div>
+
+        <button class="glow-button full-width" type="submit">Save Artwork</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="add.js"></script>
+</body>
+</html>
